@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" width="48" height="48" role="img" aria-label="MWI Coffee">
+  <circle cx="24" cy="24" r="24" fill="#2b1a12"/>
+  <path d="M14 20h16v6a8 8 0 0 1-8 8h0a8 8 0 0 1-8-8v-6z" fill="#c9a27a"/>
+  <path d="M30 21h3.5a3.5 3.5 0 0 1 0 7H30" fill="none" stroke="#c9a27a" stroke-width="2.2"/>
+  <path d="M18 14c-1.2 1.4-1.2 2.6 0 4M23 13c-1.2 1.4-1.2 2.6 0 4M28 14c-1.2 1.4-1.2 2.6 0 4" fill="none" stroke="#b5651d" stroke-width="2" stroke-linecap="round"/>
+</svg>

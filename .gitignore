@@ -1,0 +1,3 @@
+# Drop-demo artifact (built on demand, not part of the git-deployed site)
+mwi-coffee.zip
+.DS_Store
